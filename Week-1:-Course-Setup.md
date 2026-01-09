@@ -20,3 +20,10 @@
 ```bash
 https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
 ```
+2. Run Docker image (Creating new container from image):
+```bash
+docker run -e PASSWORD=changeit  
+  -v "$(pwd)":/home/rstudio/projects
+  -p 8787:8787 risserlin/bcb420-base-image:winter2026
+```
+3. Open up [link] (http://localhost:8787)
