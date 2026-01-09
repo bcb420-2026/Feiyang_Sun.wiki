@@ -16,3 +16,7 @@
 * Linked wiki url to bcb420-2026 [course repo] (https://github.com/bcb420-2026/Student-Wiki/wiki)
 
 ## Docker Exercise
+1. Copy BCB420 Winter 2026 course image:
+```bash
+https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
+```
