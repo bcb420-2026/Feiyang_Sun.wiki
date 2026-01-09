@@ -13,7 +13,7 @@
 * Started a new issue in bcb420-2026/Student-wiki repo
 * Requested to be added to student group and course repo
 * Created my own course wiki page
-* Linked wiki url to bcb420-2026 [course repo] (https://github.com/bcb420-2026/Student-Wiki/wiki)
+* Linked wiki url to bcb420-2026 [course repo](https://github.com/bcb420-2026/Student-Wiki/wiki)
 
 ## Docker Exercise
 1. Copy BCB420 Winter 2026 course image:
@@ -26,4 +26,4 @@ docker run -e PASSWORD=changeit
   -v "$(pwd)":/home/rstudio/projects
   -p 8787:8787 risserlin/bcb420-base-image:winter2026
 ```
-3. Open up [link] (http://localhost:8787)
+3. Open up [link](http://localhost:8787)
