@@ -29,8 +29,6 @@ docker run -e PASSWORD=changeit
 3. Open up (http://localhost:8787)
 Access RStudio server
 
-<br>
-<br>
 # Homework assignment: Docker
 1. Build a Dockerfile, write in commands (as shown below)
 2. Install new packages: DESeq2, pheatmap, enrichplot
