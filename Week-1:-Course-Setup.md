@@ -27,3 +27,12 @@ docker run -e PASSWORD=changeit
   -p 8787:8787 risserlin/bcb420-base-image:winter2026
 ```
 3. Open up (http://localhost:8787)
+Access RStudio server
+
+# Homework assignment: Docker
+1. Build a Dockerfile
+2. Install new packages: DESeq2, pheatmap, enrichplot
+```bash
+RUN R -e "BiocManager::install(c('DESeq2', 'enrichplot'))"
+RUN R -e "install.packages('pheatmap')"
+```
