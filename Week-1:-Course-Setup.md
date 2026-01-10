@@ -9,13 +9,13 @@
 6. Create a new image and container from the bcb420 Dockerfile - see - https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
 7. Document your progress as a new entry in your journal
 
-## Github Setup Process
+## Github setup process
 * Started a new issue in bcb420-2026/Student-wiki repo
 * Requested to be added to student group and course repo
 * Created my own course wiki page
 * Linked wiki url to bcb420-2026 [course repo](https://github.com/bcb420-2026/Student-Wiki/wiki)
 
-## Docker Exercise
+## Docker exercise
 1. Copy BCB420 Winter 2026 course image:
 ```bash
 https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
@@ -29,10 +29,28 @@ docker run -e PASSWORD=changeit
 3. Open up (http://localhost:8787)
 Access RStudio server
 
+<br>
+<br>
 # Homework assignment: Docker
-1. Build a Dockerfile
+1. Build a Dockerfile, write in commands (as shown below)
 2. Install new packages: DESeq2, pheatmap, enrichplot
 ```bash
+FROM risserlin/bcb420-base-image:winter2026
 RUN R -e "BiocManager::install(c('DESeq2', 'enrichplot'))"
 RUN R -e "install.packages('pheatmap')"
 ```
+3. Build image
+```{bash}
+docker build -t bcb420_r_image_fs
+```
+4. Run the container
+```{bash}
+docker run -d `
+  -e PASSWORD=changeit `
+  -v F:/Docker/Github_repo:/home/rstudio/projects `
+  -p 8787:8787 `
+  bcb420_r_image_fs
+# The "-v" command mapped a drive from the host machine to a drive on the container
+```
+5. Write RNotebook scripts
+6. Push file to github repo
