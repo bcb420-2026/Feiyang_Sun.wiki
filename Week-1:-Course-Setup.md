@@ -55,3 +55,4 @@ docker run -d `
 
 ## Week1 reading materials
 [The five pillars of computational reproducibility: bioinformatics and beyond](../blob/main/Week1/five_pillars_comput_reprod_June2023.pdf)
+[Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers](../blob/main/Week1/Reproducibility_bioinfo_Nature_Oct2021.pdf)
