@@ -52,3 +52,6 @@ docker run -d `
 ```
 5. Write RNotebook scripts
 6. Push file to github repo
+
+## Week1 reading materials
+[The five pillars of computational reproducibility: bioinformatics and beyond](../blob/main/Week1/five_pillars_comput_reprod_June2023.pdf)
