@@ -36,22 +36,22 @@ cat$                # matches "cat" at the end of a line
 ## Data frame operations
 Examples in the Mock quiz:
 ```{r}
-# return prot with expression greater than 20 in 1+ condition
+# Q3: return prot with expression greater than 20 in 1+ condition
 myIDs$name[which(myIDs$ctrl > 20 | myIDs$stim > 20)]
 
-# add a new column named "fold_change"
+# Q4: add a new column named "fold_change"
 myIDs$fold_change = log(myIDs$stim/myIDs$ctrl, base = 2)
 
-# return prot with both uID and refID available
+# Q5: return prot with both uID and refID available
 myIDs$name[which(!is.na(myIDs$uID) & !is.na(myIDs$refID))]
 
-# select prot shorter than 2000 residues
+# Q8: select prot shorter than 2000 residues
 tf$name[which(tf$seqLen < 2000)]
 
-# return the number of prot longer than "Hoxa5"
+# Q9: return the number of prot longer than "Hoxa5"
 length(which(tf$seqLen > tf$seqLen[which(tf$name == "Hoxa5")]))
 
-# return distinct species
+# Q10: return distinct species
 unique(tf$species)
 ```
 
@@ -84,6 +84,40 @@ m[, 2]
 # Q18: What is the output of:
 m[ncol(m), nrow(m)]
 # Answer: Error
+
+# Q19: By excluding the parameter "byrow" would the answer to the previous question be different?
+# Answer: byrow = FALSE is default value for the parameter.
 ```
 
+## Basic operations in R
+Examples in the Mock quiz:
+```{r}
+# Q6: You get the error: Error in str_pad("DIVMTQSPSS", 15): could not find function "str_pad". What happened, how do you fix this?
+library("stringr")
+
+# Q7: What is one way this string representation of a sequence can be split into a vector of single characters?
+seq <- "mssyfvnsfpngpdy"
+unlist(strsplit(seq, split = ""))
+
+# Q11: Given x <- 6:1, for each of the below check true for the R commands that give the result 3.5.
+x <- 6:1
+mean(x)
+mean(x[])
+mean(x[c(-1, -6)])
+mean(x[c(2,2,5,5)])
+sum(x)/length(x)
+mean(x[1:6])
+mean(6:1)
+mean(x[c(TRUE,FALSE,FALSE,FALSE,FALSE,TRUE)])
+mean(x[x==3] + 0.5)
+mean(x[X>2]) - 1
+```
 # Bioinformatics basics
+## Protein
+Examples in the Mock quiz:
+```{r}
+# Q13: Describe an abstraction to present protein-protein interactions
+
+# Q20: Name the different types of identifiers that can be associated with a protein?
+# Answer: uniprot(Q00987), refseq(NP_001138811), ensembl(ENST0000258149), HGNC/Hugo Gene ID(HGNC:6973), MGI(finally recently retired)
+```
