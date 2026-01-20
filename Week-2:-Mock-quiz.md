@@ -92,7 +92,7 @@ m[ncol(m), nrow(m)]
 ## Basic operations in R
 Examples in the Mock quiz:
 ```{r}
-# Q6: You get the error: Error in str_pad("DIVMTQSPSS", 15): could not find function "str_pad". What happened, how do you fix this?
+# Q6: You get the error: Error in str_pad("DIVMTQSPSS", 15): could not find function "str_pad". What happened?
 library("stringr")
 
 # Q7: What is one way this string representation of a sequence can be split into a vector of single characters?
@@ -119,5 +119,6 @@ Examples in the Mock quiz:
 # Q13: Describe an abstraction to present protein-protein interactions
 
 # Q20: Name the different types of identifiers that can be associated with a protein?
-# Answer: uniprot(Q00987), refseq(NP_001138811), ensembl(ENST0000258149), HGNC/Hugo Gene ID(HGNC:6973), MGI(finally recently retired)
+# Answer: uniprot(Q00987), refseq(NP_001138811), ensembl(ENST0000258149), HGNC/Hugo Gene ID(HGNC:6973), 
+# MGI(finally recently retired)
 ```
