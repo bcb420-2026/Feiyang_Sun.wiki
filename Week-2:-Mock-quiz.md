@@ -111,6 +111,11 @@ mean(6:1)
 mean(x[c(TRUE,FALSE,FALSE,FALSE,FALSE,TRUE)])
 mean(x[x==3] + 0.5)
 mean(x[X>2]) - 1
+
+# Q21: Why does strsplit() need unlist? Couldn't it just return a vector?
+# Answer: Because strsplit() is designed to handle a character vector and each string may split into a 
+# different-length result, it must return a list, and unlist() is only needed when you know there is a 
+# single string and want a flat vector.
 ```
 # Bioinformatics basics
 ## Protein
