@@ -1,4 +1,4 @@
-# R basics
+# 2.1.R basics
 ## Regular expression (regex)
 Example in the Mock quiz:
 ```{r}
@@ -117,7 +117,7 @@ mean(x[X>2]) - 1
 # different-length result, it must return a list, and unlist() is only needed when you know there is a 
 # single string and want a flat vector.
 ```
-# Bioinformatics basics
+# 2.2.Bioinformatics basics
 ## Protein
 Examples in the Mock quiz:
 ```{r}
