@@ -1,4 +1,4 @@
-# Task: Github and Docker account setup
+# 1.1.Task: Github and Docker account setup
 
 ## Instructions
 1. Submit issue in the [Student Wiki repo - issuesLinks to an external site.](https://github.com/bcb420-2026/Student-Wiki/issues) with your github name.
@@ -29,7 +29,7 @@ docker run -e PASSWORD=changeit
 3. Open up (http://localhost:8787)
 Access RStudio server
 
-# Homework assignment: Docker
+# 1.2.Homework assignment: Docker
 1. Build a Dockerfile, write in commands (as shown below)
 2. Install new packages: DESeq2, pheatmap, enrichplot
 ```bash
