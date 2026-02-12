@@ -1,3 +1,6 @@
+# Link to assignment
+[RNotebook](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/A1/A1_FeiyangSun.Rmd)
+
 # 1. Dataset selection
 In this assignment, I selected the RNA-seq dataset (GEO accession: GSE263406) from a study investigating how nonsense-mediated RNA decay (NMD) is regulated in a cell type-specific manner during human neural development. Overall, the dataset consists of bulk RNA-seq data from NPCs differentiated from hESCs, comparing control and UPF3B knockout (KO) groups to identify UPF3B-dependent NMD target transcripts.
 
@@ -23,8 +26,20 @@ The full dataset (after simple filtering) contains 43884 genes and 12 samples: s
 ## 2.3. Visualizing library sizes across samples
 
 ## 2.4. Mapping to HUGO ids
-
+* In the GEO dataset, genes are annotated using Ensembl gene IDs, so I will map these Ensembl gene IDs to the corresponding HGNC symbols whenever such mappings exist. Package `biomaRt`  is applied in this step. 
+* Of the 43,884 original genes, 31,282 were successfully mapped to HGNC symbols.
 
 # 3. Normalization
+* Visualizing raw counts distribution
+* Filtering low expressions
+* Perform TMM normalization
+* Comparing distribution plots before and after normalization
+
+Note: TMM (Trimmed Mean of M-values) normalization is applied because the dataset consists of bulk RNA-seq data comparing control and UPF3B-KO human neural progenitor cells (NPCs). TMM is particularly suitable here as it adjusts for differences in library size and sequencing depth across samples, while assuming that the majority of genes are not differentially expressed—a reasonable assumption in this context since only a subset of mRNAs are expected to be sensitive to NMD.
 
 # 4. Differential expression analysis
+* Multidimensional scaling
+* Biological coefficient of variation plot
+* Calculating p-values & multiple hypothesis testing
+* Volcano plot
+* Top hits - Heatmap
