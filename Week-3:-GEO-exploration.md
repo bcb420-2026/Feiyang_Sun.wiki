@@ -10,3 +10,8 @@ git subtree add --prefix=in_class_exercises/using_geometadb external main --squa
 ```{r}
 bookdown::render_book(".")
 ```
+
+## Week 3 reading materials
+[FromBenchtoBytes](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week3/Reading/FromBenchtoBytes.pdf)
+
+[RNA_sequencing-the_teenage_years](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week3/Reading/RNA_sequencing-the_teenage_years_Nat_Rev_Genetics.pdf)
