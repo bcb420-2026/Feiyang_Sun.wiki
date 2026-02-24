@@ -128,5 +128,5 @@ Examples in the Mock quiz:
 # MGI(finally recently retired)
 ```
 
-## Week 2 review file
+# Week 2 review file
 [Mock Quiz](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week2/Lecture2_Mock_Quiz.pdf)
