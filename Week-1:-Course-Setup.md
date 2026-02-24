@@ -31,7 +31,7 @@ Access RStudio server
 
 # 1.2.Homework assignment: Docker
 1. Build a Dockerfile, write in commands (as shown below)
-2. Install new packages: DESeq2, pheatmap, enrichplot
+2. Install new packages: `DESeq2`, `pheatmap`, `enrichplot`
 ```bash
 FROM risserlin/bcb420-base-image:winter2026
 RUN R -e "BiocManager::install(c('DESeq2', 'enrichplot'))"
