@@ -16,8 +16,13 @@ Specifically, bulk RNA-seq was performed on neural progenitor cells (NPCs) diffe
 
 ## 1.2. Dataset processing
 
+After id mapping and simple filtering, **19,197** genes were left for downstream analysis.
+
+Normalization was performed using the TMM (Trimmed Mean of M-values) method ([Robinson & Oshlack, 2010](https://bcb420-2026.github.io/Feiyang_Sun/A2/A2_FeiyangSun.html#ref-robinson_scaling_2010)) to adjust for differences in library size and sequencing depth, assuming most genes are not differentially expressed.
+
 ## 1.3. Differential Expression Analysis
 
+Using an FDR cutoff of `0.05` and applying an additional threshold of `|log2FC| > 1` yielded **1209** high-confidence genes. UPF3B knockout led to more down-regulated genes (n = 727) than up-regulated (n = 482), suggesting a primarily positive regulatory role in NPCs and highlighting its cell type-specific effects.
 
 # 2. Over-representation analysis (ORA)
 
