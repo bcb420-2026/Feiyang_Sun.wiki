@@ -156,6 +156,34 @@ The network contains 412 nodes and 1078 edges, showing moderately connected gene
 
 ## 4.2 Finding clusters with Annotation
 
+### 4.2.1 Generate an annotation set using AutoAnnotate
 
+**Cluster creation:**
 
-##
+Perform clustering via `clusterMaker2 app` <br>
+cluster algorithm: `MCL algorithm` <br>
+edge weight column: `similarity coefficient` <br>
+create singleton clusters: `No` <br>
+layout network to minimize cluster overlap: `No` <br>
+
+**Label creation:**
+
+Generate node labels using `WordCloud app` (most frequent word in cluster and adjacent words) <br>
+label column: `GS_DESCR` <br>
+maximum words per label of `3 (default)` <br>
+minimum word occurrence of `1 (default)` <br>
+adjacent word bonus of `8 (default)`
+
+[Figure 7.](https://bcb420-2026.github.io/Feiyang_Sun/A2/A2_FeiyangSun.html#generate-an-annotation-set-using-autoannotate)
+
+### 4.2.2 AutoAnnotate display - after layout
+
+[Figure 8. & Figure 9.](https://bcb420-2026.github.io/Feiyang_Sun/A2/A2_FeiyangSun.html#autoannotate-display---after-layout)
+
+## 4.3 Results summary and interpretations
+
+[See details in html.](https://bcb420-2026.github.io/Feiyang_Sun/A2/A2_FeiyangSun.html#results-summary-and-interpretations)
+
+## 4.4 Supporting Evidence from Literature
+
+[See details in html.](https://bcb420-2026.github.io/Feiyang_Sun/A2/A2_FeiyangSun.html#supporting-evidence-from-literature)
