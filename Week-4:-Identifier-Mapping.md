@@ -100,3 +100,20 @@ counts_with_hugo <- counts %>%
   left_join(id_mapping_unique, by = c("Geneid" = "ensembl_gene_id")) %>%
   dplyr::select(Geneid, hgnc_symbol, everything())
 ```
+
+# Week 4 reading materials
+[EdgeR_DESeq_Nature_Protocol](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week4/Reading/EdgeR_DESeq_Nature_Protocol.pdf)
+
+This paper provides a clear and systematic introduction to count-based differential expression analysis for RNA-seq data using R and Bioconductor. I found it particularly helpful in explaining the statistical foundations behind methods like normalization and dispersion estimation, which are often treated as “black boxes” in practice. The emphasis on modeling count data with appropriate distributions (such as the negative binomial) deepened my understanding of why these methods are preferred over simpler approaches. Overall, the paper not only serves as a practical guide but also strengthens conceptual insight into RNA-seq analysis workflows, making it highly valuable for both beginners and more experienced users.
+
+[edgeR_updateJan2024](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week4/Reading/edgeR_updateJan2024.pdf)
+
+This paper highlights the substantial improvements introduced in edgeR 4.0, particularly its enhanced ability to handle small counts and large-scale datasets. I found it especially valuable in demonstrating how methodological refinements can directly improve robustness and flexibility in real-world RNA-seq analyses. The updated framework provides more reliable inference in low-count scenarios, which is a common challenge in practice.
+
+[normalization_methods_Rnaseq](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week4/Reading/normalization_methods_Rnaseq.pdf)
+
+This paper offers a thoughtful comparison of between-sample normalization methods by focusing on their underlying assumptions rather than just their performance. I found this perspective particularly insightful, as it emphasizes that no single method is universally optimal -- each approach depends on the data structure and biological context. The discussion helped me better understand when commonly used methods (like TMM or RLE) are appropriate and when they may introduce bias. Overall, the paper strengthened my awareness that careful method selection is critical for reliable downstream differential expression analysis.
+
+[tmm_normalization](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week4/Reading/tmm_normalization.pdf)
+
+This paper introduces the TMM (Trimmed Mean of M-values) normalization method, which I found both intuitive and practically impactful for RNA-seq analysis. It clearly explains how compositional differences between samples can bias differential expression results and proposes a robust way to correct for this. I especially appreciated how the method accounts for extreme expression values by trimming, making it more stable in real datasets. Overall, the paper deepened my understanding of normalization as a critical step and highlighted why TMM has become a standard approach in tools like edgeR.
