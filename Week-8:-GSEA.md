@@ -107,7 +107,7 @@ GSEA, in contrast, uses rank-based enrichment scores, capturing cumulative effec
 
 # Link to `Cytoscape` journal
 
-[Cytoscape pipeline](https://github.com/bcb420-2026/Feiyang_Sun/wiki/Week-9:-Cytoscape)
+[Cytoscape pipeline notes](https://github.com/bcb420-2026/Feiyang_Sun/wiki/Week-9:-Cytoscape)
 
 # Week 8 reading materials
 [GSEA_original_pub](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week8/Reading/GSEA_original_pub.pdf)
