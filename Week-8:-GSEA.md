@@ -105,3 +105,7 @@ Direct, quantitative comparison between ORA and GSEA is not straightforward due 
 
 GSEA, in contrast, uses rank-based enrichment scores, capturing cumulative effects across the gene list and revealing additional pathways with smaller individual gene effects. As a result, GSEA often reports more extensive pathway enrichment, providing a broader perspective on transcriptional changes that may be missed in threshold-based ORA. Comparisons between the two methods are therefore qualitative, focusing on convergent biological patterns rather than exact overlaps in pathway lists.
 
+# Week 8 reading materials
+[GSEA_original_pub](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week8/Reading/GSEA_original_pub.pdf)
+
+This seminal paper introduces gene set enrichment analysis (GSEA) as a knowledge-driven approach for interpreting genome-wide expression data. I found it particularly impactful in showing how considering predefined gene sets, rather than individual genes, can reveal subtle but coordinated changes in biological pathways. The method elegantly addresses the multiple-testing problem and improves interpretability, especially in complex datasets.
