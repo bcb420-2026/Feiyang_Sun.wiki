@@ -1,3 +1,6 @@
+# Link to `GSEA` journal
+[GSEA pipeline notes](https://github.com/bcb420-2026/Feiyang_Sun/wiki/Week-8:-GSEA)
+
 To interpret and explore the results of gene set enrichment analysis (GSEA), we used Cytoscape ([Shannon et al., 2003](https://bcb420-2026.github.io/Feiyang_Sun/A2/A2_FeiyangSun.html#ref-Shannon2003)), a network-based visualization platform. Within Cytoscape, the EnrichmentMap app ([Merico et al., 2010](https://bcb420-2026.github.io/Feiyang_Sun/A2/A2_FeiyangSun.html#ref-Merico2010)) was used to construct a network representation of the enriched pathways. Each node in the network represents a gene set, while edges indicate gene overlap between sets.
 
 # 9.1. Creating the Enrichment Map
