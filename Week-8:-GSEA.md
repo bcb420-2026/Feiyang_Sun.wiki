@@ -105,6 +105,10 @@ Direct, quantitative comparison between ORA and GSEA is not straightforward due 
 
 GSEA, in contrast, uses rank-based enrichment scores, capturing cumulative effects across the gene list and revealing additional pathways with smaller individual gene effects. As a result, GSEA often reports more extensive pathway enrichment, providing a broader perspective on transcriptional changes that may be missed in threshold-based ORA. Comparisons between the two methods are therefore qualitative, focusing on convergent biological patterns rather than exact overlaps in pathway lists.
 
+# Link to `Cytoscape` journal
+
+[Cytoscape pipeline](https://github.com/bcb420-2026/Feiyang_Sun/wiki/Week-9:-Cytoscape)
+
 # Week 8 reading materials
 [GSEA_original_pub](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week8/Reading/GSEA_original_pub.pdf)
 
