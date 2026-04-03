@@ -125,3 +125,12 @@ norm_cpm_df <- norm_cpm_df[order(rownames(norm_cpm_df)), ]
 
 <img src="https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week5/Figures/density_TMM.png" width="800">
 
+# Week 5 reading materials
+
+[Geistlinger_ORA_gold_standards](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week5/Reading/Geistlinger_ORA_gold_standards.pdf)
+
+This paper addresses a critical gap in gene set enrichment analysis (GSEA) by proposing a more standardized and rigorous benchmarking framework. I found it particularly valuable in highlighting how differences in datasets, evaluation metrics, and assumptions can lead to inconsistent conclusions about method performance. The emphasis on reproducibility and fair comparison made me more aware of the limitations of simply choosing “popular” tools without understanding their context.
+
+[Reimand_Nature_Annotation_decay](https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week5/Reading/Reimand_Nature_Annotation_decay.pdf)
+
+This paper highlights an often overlooked but important issue in pathway enrichment analysis—the impact of outdated gene annotations. I found it particularly insightful in demonstrating how using obsolete annotations can lead to missing or misleading biological interpretations, even when the analytical methods themselves are sound. The study emphasizes that data quality and annotation currency are just as critical as the choice of statistical tools.
