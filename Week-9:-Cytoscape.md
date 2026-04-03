@@ -48,7 +48,7 @@ Label creation:
 
 ## 2. `AutoAnnotate` display - after layout
 
-<img src="https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week8/Figure/up_down_pathways_UPF3BKO_f.png" width="800">
+<img src="https://github.com/bcb420-2026/Feiyang_Sun/blob/main/Week9/Figure/pathways.png" width="800">
 
 > **Figure 8. Functional clustering of enriched gene sets after layout.** Application of a network layout improved the spatial separation and organization of clusters, facilitating clearer visualization of functional themes and relationships among enriched gene sets.
 
